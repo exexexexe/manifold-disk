@@ -1,0 +1,32 @@
+{
+  "name": "manifold-disk",
+  "version": "0.1.0",
+  "description": "See what fills your disk, drawn in Manifold's views. A WinDirStat-style disk usage explorer for Windows.",
+  "private": true,
+  "repository": "github:exexexexe/manifold-disk",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "vite": "vite --port 5174 --strictPort",
+    "vite:build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1",
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "d3": "^7.9.2",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/d3": "^7.4.3",
+    "@types/three": "^0.170.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
